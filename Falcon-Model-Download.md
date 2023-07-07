@@ -3,7 +3,7 @@
   These python transformers models from Huggingface can not be directly used  
   Use falcon_convert.py to convert them into Foundation version models (see below)  
 * **Foundation versions:**  
-  These are the 16 and 32 bit primitive ggml V1 models created by the falcon_convert.py python script.
+  These are the 16 and 32 bit primitive ggml V1 models created by the falcon_convert.py python script.  
   These are not to be used directly by ggllm.cpp, only as input of falcon_quantize  
   You need tokenizer.json in the same directory to quantizer them  
   tokenizer.json is available on the Huggingface Files page of each model.  
