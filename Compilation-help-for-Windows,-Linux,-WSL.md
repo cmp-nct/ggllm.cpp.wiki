@@ -24,6 +24,7 @@ make falcon_main falcon_quantize falcon_perplexity
 
 **Windows and Demos**
 _Note: those tutorials are before the latest performance patches_
+_NOTE: Do not use Powershell. Use Visual Studio Code or cmd.exe. Powershell is not compatible with cmake_
 Video tutorial for Windows compilation without WSL:  
 https://www.youtube.com/watch?v=BALw669Qeyw     
 Another demo of Falcon 40B at 5 bit quantization:  
