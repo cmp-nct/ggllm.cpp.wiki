@@ -49,3 +49,10 @@ export LD_LIBRARY_PATH="/usr/local/cuda/lib64:$LD_LIBRARY_PATH"
 export PATH="/usr/local/cuda/bin:$PATH"
 # now start with a fresh cmake and all should work 
 ```
+
+
+**Random Windows hints**  
+_This one cost me 12 hours: If you have CUDA problems as if you were running on an old CUDA version or old GPU (compute version) or cuda compilation problems:_
+_Close all powershell windows (really all of them)_
+_Close any command shells, close visual studio (make sure all are closed)_
+_Then try again in a fresh shell, it might just work now. It's not a "path" problem, it's something deeper in Windows 11._
